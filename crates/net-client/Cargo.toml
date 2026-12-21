@@ -1,0 +1,23 @@
+[package]
+name = "net-client"
+description = "policy, client, compat, connect, doh"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+net-address = { path = "../net-address" }
+extras.workspace = true
+anyhow.workspace = true
+futures-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+url.workspace = true
+net-dns = { path = "../net-dns" }
+net-firewall = { path = "../net-firewall" }
+net-proxy = { path = "../net-proxy" }
+net-tcp = { path = "../net-tcp" }
+net-tls = { path = "../net-tls" }

@@ -1,0 +1,14 @@
+[package]
+name = "net-owner"
+description = "The owner part of net, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+sysinfo.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true

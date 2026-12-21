@@ -1,0 +1,17 @@
+[package]
+name = "net-protocols"
+description = "FTP, SMTP, POP3, IMAP, MQTT, HTTP/2, Xet and the small protocols, on the same policy as the rest of net"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+anyhow.workspace = true
+extras.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+net-address = { path = "../net-address" }
+net-client = { path = "../net-client" }
+net-tls = { path = "../net-tls" }

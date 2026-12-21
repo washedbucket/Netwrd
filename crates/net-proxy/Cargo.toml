@@ -1,0 +1,16 @@
+[package]
+name = "net-proxy"
+description = "The proxy part of net, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+net-address = { path = "../net-address" }
+anyhow.workspace = true
+serde.workspace = true
+tokio.workspace = true
+url.workspace = true
+net-tls = { path = "../net-tls" }

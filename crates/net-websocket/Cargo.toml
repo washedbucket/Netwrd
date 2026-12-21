@@ -1,0 +1,17 @@
+[package]
+name = "net-websocket"
+description = "The ws part of net, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+extras.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+url.workspace = true
+net-client = { path = "../net-client" }
+net-http = { path = "../net-http" }
+net-tls = { path = "../net-tls" }

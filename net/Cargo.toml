@@ -1,0 +1,39 @@
+[package]
+name = "netwrd"
+description = "The Cascade network stack: policy, DNS, firewall, TCP with Happy Eyeballs, TLS, an HTTP/1.1 client with a connection pool, an HTTP server, WebSocket, SOCKS5 and HTTP proxies, fetching and web search"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+name = "netwrd"
+path = "src/lib.rs"
+
+[dependencies]
+net-address = { path = "../crates/net-address" }
+net-tcp = { path = "../crates/net-tcp" }
+net-protocols = { path = "../crates/net-protocols" }
+net-proxy = { path = "../crates/net-proxy" }
+net-privacy = { path = "../crates/net-privacy" }
+net-firewall = { path = "../crates/net-firewall" }
+net-dns = { path = "../crates/net-dns" }
+net-client = { path = "../crates/net-client" }
+net-http = { path = "../crates/net-http" }
+net-websocket = { path = "../crates/net-websocket" }
+net-server = { path = "../crates/net-server" }
+net-fetch = { path = "../crates/net-fetch" }
+net-search = { path = "../crates/net-search" }
+net-tls = { path = "../crates/net-tls" }
+net-ssh = { path = "../crates/net-ssh" }
+net-owner = { path = "../crates/net-owner" }
+extras.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+url.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true

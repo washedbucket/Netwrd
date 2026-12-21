@@ -1,0 +1,15 @@
+[package]
+name = "net-firewall"
+description = "The firewall part of net, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+net-privacy = { path = "../net-privacy" }
+anyhow.workspace = true
+chrono.workspace = true
+serde.workspace = true
+tokio.workspace = true

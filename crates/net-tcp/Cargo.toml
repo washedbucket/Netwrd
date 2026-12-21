@@ -1,0 +1,13 @@
+[package]
+name = "net-tcp"
+description = "The tcp part of net, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+anyhow.workspace = true
+futures-util.workspace = true
+tokio.workspace = true

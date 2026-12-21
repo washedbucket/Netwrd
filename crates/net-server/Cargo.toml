@@ -1,0 +1,15 @@
+[package]
+name = "net-server"
+description = "The server part of net, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+anyhow.workspace = true
+tokio.workspace = true
+net-http = { path = "../net-http" }
+net-tls = { path = "../net-tls" }
+net-websocket = { path = "../net-websocket" }
